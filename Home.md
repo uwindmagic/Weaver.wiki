@@ -1,4 +1,4 @@
-**English** · [简体中文](https://github.com/uwindmagic/Weaver/wiki/Home-zh-CN) · [Repository](https://github.com/uwindmagic/Weaver)
+**English** · [简体中文](https://github.com/uwindmagic/Weaver/wiki/Home%E2%80%90zh%E2%80%90CN) · [Repository](https://github.com/uwindmagic/Weaver)
 
 Weaver is an embeddable runtime for connecting user-built tools through typed ports. Unreal Engine is the first host integration target.
 
