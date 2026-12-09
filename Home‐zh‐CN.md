@@ -1,4 +1,4 @@
-[English](https://github.com/uwindmagic/Weaver/wiki/Home) · **简体中文** · [项目仓库](https://github.com/uwindmagic/Weaver)
+[English](https://github.com/uwindmagic/Weaver/wiki) · **简体中文** · [项目仓库](https://github.com/uwindmagic/Weaver)
 
 织网通过类型化端口连接用户工具，首个宿主集成目标是 Unreal Engine。公开仓库处于早期阶段，以下步骤适用于包含相应工具及样例的开发检出。
 
